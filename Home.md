@@ -12,7 +12,7 @@
 
 Every feature can be switched off in Settings.
 
-**Current version: 0.9.1.** [Download it from the Releases page](https://github.com/SorcerTek/Root-Word/releases).
+**Current version: 1.0.0.** [Download it from the Releases page](https://github.com/SorcerTek/Root-Word/releases).
 
 ## Where to start
 
