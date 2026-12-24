@@ -1,5 +1,7 @@
 # Settings
 
+This page is about the Tab5. The Mac app has the same switches, except those for the Tab5's own screen and keyboard.
+
 Tap **Books**, then **Settings** at the top right, to turn each feature on or off. A feature that is off loads nothing, so it uses no memory. Your choices are remembered.
 
 | Switch | What it does |
@@ -19,6 +21,7 @@ Tap **Books**, then **Settings** at the top right, to turn each feature on or of
 | Bookmarks | Press and hold a verse, then tap Bookmark. |
 | Notes | Write notes on verses. |
 | Highlights | Colour a verse. |
+| Branches | From a verse, the same story or meaning elsewhere in the Bible. |
 | Study | The Study page: guides and practice. |
 | Tab5 keyboard | Use the M5Stack Tab5 Keyboard. |
 

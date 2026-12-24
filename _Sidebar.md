@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installing](Installing)
+- [The Mac app](Mac-App)
 - [SD Card](SD-Card)
 - [Reading](Reading)
 - [Wellspring](Wellspring)
@@ -9,6 +10,7 @@
 - [Voices](Voices)
 - [Daily Bread](Daily-Bread)
 - [Seek](Seek)
+- [Branches](Branches)
 - [Bookmarks, Notes and Highlights](Bookmarks-Notes-and-Highlights)
 - [Study](Study)
 - [Settings](Settings)

@@ -7,6 +7,7 @@ Press and hold any verse to open the **verse page**. At the top is the verse's r
 - **Bookmark** (or **Remove bookmark**): a red ribbon by the verse number. Your bookmarks are listed under **Bookmarks** on the Books page.
 - **Write a note** (or **Read or edit note** and **Delete note**): see Notes below.
 - **Highlight**: colour the verse yellow, green, blue or pink, like a highlighter in a paper Bible. **None** takes the colour off.
+- **Branches**: see where the Bible tells the same story or says the same thing. See [Branches](Branches).
 - **Close** (or **‹ Back**) goes back to the reader.
 
 Each choice shows a short message in the reader when it is done ("Bookmark added: John 3:16").
