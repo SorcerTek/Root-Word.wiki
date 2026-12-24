@@ -11,6 +11,7 @@
 - [Daily Bread](Daily-Bread)
 - [Seek](Seek)
 - [Branches](Branches)
+- [Waymarks](Waymarks)
 - [Bookmarks, Notes and Highlights](Bookmarks-Notes-and-Highlights)
 - [Study](Study)
 - [Settings](Settings)

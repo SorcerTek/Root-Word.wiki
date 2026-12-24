@@ -22,6 +22,7 @@ Tap **Books**, then **Settings** at the top right, to turn each feature on or of
 | Notes | Write notes on verses. |
 | Highlights | Colour a verse. |
 | Branches | From a verse, the same story or meaning elsewhere in the Bible. |
+| Waymarks | The places the Bible names, on a map. |
 | Study | The Study page: guides and practice. |
 | Tab5 keyboard | Use the M5Stack Tab5 Keyboard. |
 

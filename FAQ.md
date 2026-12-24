@@ -12,6 +12,9 @@ It is not from the App Store. Open System Settings > Privacy & Security and clic
 **Branches says it needs files.**
 Copy `branches.txt`, `branches.idx`, `related.txt` and `related.idx` from the SD card zip into `rootword` on the card. See [Branches](Branches).
 
+**Waymarks says the map could not be opened.**
+Copy `places.txt`, `places.idx`, `placewords.txt`, `placewords.idx`, `waymarks.map`, `atlas.map` and `atlas.txt` from the SD card zip into `rootword` on the card. See [Waymarks](Waymarks).
+
 **Can I install it on the Tab5 over USB?**
 Please don't. Install it with M5 Launcher from the card's `downloads` folder. Flashing over USB overwrites M5 Launcher. See [Installing](Installing).
 
